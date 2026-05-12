@@ -68,30 +68,21 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 sm:h-20">
-            {/* Logo + Nome da empresa */}
+            {/* APENAS A LOGO - sem texto ao lado */}
             <a 
               href="#inicio" 
-              className="flex items-center gap-3 group"
+              className="flex items-center group"
               aria-label="DRC Advogados - Voltar ao início"
             >
-              <div className="relative w-10 h-10 sm:w-12 sm:h-12 flex-shrink-0">
+              <div className="relative w-10 h-10 sm:w-12 sm:h-12">
                 <Image
                   src="/logo.png"
-                  alt=""
+                  alt="DRC Advogados"
                   fill
                   className="object-contain transition-all duration-300 group-hover:drop-shadow-[0_0_8px_rgba(201,169,110,0.4)]"
                   priority
                   sizes="48px"
                 />
-              </div>
-              {/* NOME DA EMPRESA AO LADO DA LOGO */}
-              <div className="hidden sm:flex flex-col">
-                <span className="text-sm sm:text-base font-semibold tracking-[0.2em] text-[#F5F5F0] font-serif leading-tight">
-                  DRC ADVOGADOS
-                </span>
-                <span className="text-[9px] tracking-[0.25em] text-[#C9A96E] uppercase">
-                  Advocacia Empresarial
-                </span>
               </div>
             </a>
 
