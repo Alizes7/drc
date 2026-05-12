@@ -27,29 +27,28 @@ export default function HeroSection() {
 
       {/* Content */}
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20">
-        {/* NOME DA EMPRESA - MAIS DESTACADO E PROPORCIONAL */}
+        {/* DRC ADVOGADOS — tamanho da imagem 2 (maior, mais destacado) */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-8"
+          className="mb-6"
         >
           <div className="inline-flex flex-col items-center">
-            <span className="text-[#C9A96E] text-[10px] sm:text-xs tracking-[0.4em] uppercase mb-3">
-              Escritório de Advocacia
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-[#F5F5F0] font-serif tracking-[0.15em]">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-[#F5F5F0] font-serif tracking-[0.2em]">
               DRC <span className="text-gold-gradient font-medium">ADVOGADOS</span>
             </h2>
-            <div className="mt-3 w-16 sm:w-24 h-[1px] bg-gradient-to-r from-transparent via-[#C9A96E] to-transparent" />
+            {/* Traço dourado */}
+            <div className="mt-4 w-20 sm:w-28 h-[1px] bg-gradient-to-r from-transparent via-[#C9A96E] to-transparent" />
           </div>
         </motion.div>
 
+        {/* Título principal — tamanho da imagem 1 (proporcional, ligeiramente menor que DRC) */}
         <motion.h1
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-light text-[#F5F5F0] leading-[1.1] mb-8 font-serif"
+          className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-[#F5F5F0] leading-[1.2] mb-8 font-serif"
         >
           Especializados em{" "}
           <span className="text-gold-gradient font-medium">Direito Empresarial</span>
